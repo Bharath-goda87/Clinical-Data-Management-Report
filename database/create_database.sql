@@ -93,3 +93,24 @@ SELECT
 FROM participants
 GROUP BY eligibility_status
 ORDER BY participant_count DESC;
+
+
+SELECT participant_id, sex
+FROM participants
+WHERE consent_status = 'No'
+AND eligibility_status = 'Not Eligible'
+ORDER BY sex DESC;
+
+
+SELECT participant_id, age, sex, eligibility_status
+FROM participants
+WHERE age >= 30
+AND consent_status = 'Yes'
+ORDER BY age DESC;
+
+SELECT participant_id, age, sex, eligibility_status
+FROM participants
+WHERE consent_status = 'Yes'
+AND eligibility_status = 'Pending'
+AND age BETWEEN 25 AND 40
+ORDER BY age ASC;
