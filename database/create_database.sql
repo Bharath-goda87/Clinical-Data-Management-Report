@@ -28,16 +28,25 @@ INSERT INTO participants (
 )
 VALUES
 ('SUB001', 25, 'Female', 'Yes', '2026-12-01', 'Eligible'),
-('SUB002', 32, 'Male', 'Yes', '2026-12-02', 'Eligible'),
-('SUB003', 29, 'Female', 'No', '2026-12-03', 'Not Eligible'),
-('SUB004', 45, 'Male', 'Yes', '2026-12-04', 'Pending'),
-('SUB005', 25, 'Male', 'Yes', '2026-12-05', 'Not Eligible'),
+('SUB002', 32, 'Male',   'Yes', '2026-12-02', 'Eligible'),
+('SUB003', 29, 'Female', 'No',  '2026-12-03', 'Not Eligible'),
+('SUB004', 45, 'Male',   'Yes', '2026-12-04', 'Pending'),
+('SUB005', 25, 'Male',   'Yes', '2026-12-05', 'Not Eligible'),
 ('SUB006', 35, 'Female', 'Yes', '2026-12-06', 'Eligible'),
-('SUB007', 41, 'Male', 'No', '2026-12-07', 'Not Eligible'),
+('SUB007', 41, 'Male',   'No',  '2026-12-07', 'Not Eligible'),
 ('SUB008', 30, 'Female', 'Yes', '2026-12-08', 'Eligible'),
-('SUB009', 27, 'Male', 'Yes', '2026-12-09', 'Pending'),
-('SUB010', 35, 'Female', 'No', '2026-12-10', 'Not Eligible');
-
+('SUB009', 27, 'Male',   'Yes', '2026-12-09', 'Pending'),
+('SUB010', 35, 'Female', 'No',  '2026-12-10', 'Not Eligible'),
+('SUB011', 38, 'Female', 'Yes', '2026-12-11', 'Eligible'),
+('SUB012', 52, 'Male',   'Yes', '2026-12-12', 'Pending'),
+('SUB013', 23, 'Female', 'Yes', '2026-12-13', 'Eligible'),
+('SUB014', 47, 'Male',   'No',  '2026-12-14', 'Not Eligible'),
+('SUB015', 31, 'Female', 'Yes', '2026-12-15', 'Eligible'),
+('SUB016', 60, 'Male',   'Yes', '2026-12-16', 'Not Eligible'),
+('SUB017', 28, 'Female', 'Yes', '2026-12-17', 'Pending'),
+('SUB018', 36, 'Male',   'Yes', '2026-12-18', 'Eligible'),
+('SUB019', 44, 'Female', 'No',  '2026-12-19', 'Not Eligible'),
+('SUB020', 33, 'Male',   'Yes', '2026-12-20', 'Eligible');
 -- 3. Display all participants
 
 SELECT *
