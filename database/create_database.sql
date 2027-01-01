@@ -123,3 +123,14 @@ WHERE consent_status = 'Yes'
 AND eligibility_status = 'Pending'
 AND age BETWEEN 25 AND 40
 ORDER BY age ASC;
+
+SELECT status,
+       MIN(screening_date) AS first_date,
+       MAX(screening_date) AS last_date,
+       MAX(screening_date) - MIN(screening_date) AS days_span
+FROM subjects
+GROUP BY status;
+
+SELECT *
+FROM subjects s
+WHERE age = (SELECT MAX(age) FROM subjects WHERE status = s.status);
